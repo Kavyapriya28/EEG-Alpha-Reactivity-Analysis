@@ -96,7 +96,7 @@ The initial analysis involved loading EDF recordings, inspecting EEG metadata, s
 
 Both baseline recordings from Subject 001 contained 64 channels and 9,760 samples per channel, corresponding to 61 seconds of EEG data per condition.
 
-Notebook: [Day 1 – EEG Introduction](notebooks/Day_01_EEG_Introduction.ipynb)
+Notebook: [Day 1 – EEG Introduction](Project_001_Day_01_EEG_Introduction.ipynb)
 
 ## Reproducibility
 
